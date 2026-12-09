@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вишлист для Евы 🎄</title>
+  <meta name="description" content="Мой рождественский вишлист: конкретные вещи и несколько направлений, где можно выбрать любую подходящую модель. Выбирай спокойно — я буду рад любому варианту.">
+  <meta name="theme-color" content="#1f3a34">
+  <meta property="og:title" content="Вишлист для Евы 🎄">
+  <meta property="og:description" content="Рождественский вишлист: конкретные вещи и несколько направлений, где можно выбрать любую подходящую модель.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div class="hero__inner">
+      <p class="hero__kicker">Рождество · 25 декабря</p>
+      <h1 class="hero__title">Ева, это мой<br><em>вишлист</em> <span class="hero__tree">🎄</span></h1>
+      <p class="hero__lead">
+        Собрал тут всё, что обрадует меня на праздники. Выбирай спокойно: ниже — конкретные вещи
+        и пара направлений, где я ещё не определился с моделью. Цены указаны диапазонами,
+        чтобы тебе было проще ориентироваться.
+      </p>
+
+      <div class="hero__meta">
+        <div class="countdown" id="countdown">
+          <div class="countdown__cell">
+            <b id="cd-days">–</b>
+            <span>дн.</span>
+          </div>
+          <div class="countdown__cell">
+            <b id="cd-hours">–</b>
+            <span>ч.</span>
+          </div>
+          <div class="countdown__cell">
+            <b id="cd-mins">–</b>
+            <span>мин.</span>
+          </div>
+          <p class="countdown__caption">до Рождества</p>
+        </div>
+
+        <p class="hero__hint">
+          Я очень сильно доверяю твоему выбору и знаю, что ты не ошибёшься. Будет здорово,
+          если выберешь что-то одно — то, что тебе самой больше по душе.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="Фильтр по бюджету">
+      <div class="toolbar__inner">
+        <span class="toolbar__label">Бюджет</span>
+        <div class="chips" role="group" aria-label="Показать подарки по бюджету">
+          <button class="chip is-active" type="button" data-filter="all">Все</button>
+          <button class="chip" type="button" data-filter="low">до 100 BYN</button>
+          <button class="chip" type="button" data-filter="mid">100–200 BYN</button>
+          <button class="chip" type="button" data-filter="high">200+ BYN</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="wishes" data-section>
+      <div class="section__head">
+        <h2>Мои желания</h2>
+        <p class="section__sub">
+          Пара конкретных вещей и несколько направлений, где можно выбрать любую подходящую модель.
+        </p>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-budget="mid">
+          <div class="card__media">
+            <span class="badge badge--type">На твой выбор</span>
+            <span class="badge badge--budget">100–200 BYN</span>
+            <img src="images/bag-puma.webp" alt="Чёрная спортивная сумка Puma" width="355" height="474" decoding="async">
+          </div>
+          <div class="card__body">
+            <h3>Спортивная сумка в зал</h3>
+            <p>
+              Вместительная сумка, с которой удобно ходить на тренировки: отделение для обуви,
+              боковой карман под бутылку, крепкая ручка. Цвет — любой, который выберешь ты.
+              Без огромных логотипов. На фото — просто пример, модель может быть любой.
+            </p>
+            <ul class="criteria" aria-label="Что важно">
+              <li>отделение для обуви</li>
+              <li>карман для бутылки</li>
+              <li>любой цвет</li>
+              <li>до 40 л</li>
+            </ul>
+            <p class="avail avail--yes"><i aria-hidden="true"></i>Есть в наличии в Минске — успеет</p>
+            <div class="links">
+              <a class="btn btn--primary" href="https://www.lamoda.by/c/601/bags-muzhskie-sportivnyesumki/" target="_blank" rel="noopener noreferrer">Lamoda <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--ghost" href="https://mysport.by/catalog/sportivnye-sumki/" target="_blank" rel="noopener noreferrer">Mysport <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        
+        <article class="card" data-budget="mid">
+          <div class="card__media card__media--duo">
+            <span class="badge badge--type">На твой выбор</span>
+            <span class="badge badge--budget">100–200 BYN</span>
+            <div class="duo">
+              <figure class="duo__item duo__item--regular">
+                <img src="images/powerbank-regular-cut.jpg" alt="Обычный повербанк Xiaomi с кабелем" width="354" height="865" decoding="async">
+                <figcaption>обычный</figcaption>
+              </figure>
+              <figure class="duo__item duo__item--thin">
+                <img src="images/powerbank-thin-black.jpg" alt="Тонкий чёрный магнитный повербанк Xiaomi Super Slim 5000 mAh" width="603" height="871" decoding="async">
+                <figcaption>тонкий MagSafe</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="card__body">
+            <h3>Повербанк с Type-C и беспроводной зарядкой</h3>
+            <p>
+              Компактный внешний аккумулятор с USB-C и беспроводной зарядкой. Подойдёт как обычный,
+              так и тонкий магнитный вариант в стиле MagSafe — главное, чтобы удобно крепился к телефону
+              и не занимал много места.
+            </p>
+            <ul class="criteria" aria-label="Что важно">
+              <li>USB-C вход/выход</li>
+              <li>Qi / MagSafe</li>
+              <li>5 000–10 000 мА·ч</li>
+              <li>тонкий корпус — плюс</li>
+            </ul>
+            <p class="avail avail--yes"><i aria-hidden="true"></i>В наличии в Беларуси — успеет</p>
+            <div class="links">
+              <a class="btn btn--primary" href="https://xistore.by/catalog/portativnyye_zaryadnyye/xiaomi/" target="_blank" rel="noopener noreferrer">Каталог XiStore <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--ghost" href="https://catalog.onliner.by/portablecharger/xiaomi/mdy20ebbk" target="_blank" rel="noopener noreferrer">MagSafe 5000 · Onliner <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--ghost" href="https://www.21vek.by/powerbanks/magneticpowerbank10000mahbhr08pcgl_xiaomi_10413385.html" target="_blank" rel="noopener noreferrer">Magnetic 10000 · 21vek <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-budget="high">
+          <div class="card__media">
+            <span class="badge badge--type">Конкретная модель</span>
+            <span class="badge badge--budget">200+ BYN</span>
+            <img src="images/lamp-dreamstore.jpg" alt="Белая настольная лампа Xiaomi LED Desk Lamp 2" width="1100" height="1100" decoding="async">
+          </div>
+          <div class="card__body">
+            <h3>Настольная лампа Xiaomi LED Desk Lamp 2</h3>
+            <p>
+              Модель MJTD06YL / BHR9186GL: белая, с сенсорной регулировкой яркости и температуры света.
+              Если увидишь её дешевле в другом магазине — бери там, модель та же.
+            </p>
+            <ul class="criteria" aria-label="Что важно">
+              <li>MJTD06YL / BHR9186GL</li>
+              <li>2700–5100 K</li>
+              <li>сенсорное управление</li>
+              <li>Ra95+</li>
+            </ul>
+            <p class="avail avail--yes"><i aria-hidden="true"></i>В наличии — успеет к празднику</p>
+            <div class="links">
+              <a class="btn btn--primary" href="https://5element.by/products/859106-nastolnaya-lampa-xiaomi-led-desk-lamp-2-mjtd06yl-bhr9186gl" target="_blank" rel="noopener noreferrer">5 элемент <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--ghost" href="https://dreamstore.by/product/nastolnaya-lampa-xiaomi-mijia-desk-lamp-2-mjtd06yl-belyj" target="_blank" rel="noopener noreferrer">Dreamstore <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--ghost" href="https://catalog.onliner.by/desk_lamp/xiaomi/mjtd06yl" target="_blank" rel="noopener noreferrer">Сравнить на Onliner <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-budget="low">
+          <div class="card__media">
+            <span class="badge badge--type">На твой выбор</span>
+            <span class="badge badge--budget">до 100 BYN</span>
+            <img src="images/mousepad-carpet.webp" alt="Коврик для мыши с принтом восточного ковра" width="555" height="600" decoding="async">
+          </div>
+          <div class="card__body">
+            <h3>Коврик на стол в виде ковра</h3>
+            <p>
+              Да, это ковёр. Но маленький и для мыши. Хочу, чтобы рабочий стол выглядел
+              как на даче. Любой похожий вариант подойдёт — можно даже с орнаментом поагрессивнее.
+            </p>
+            <ul class="criteria" aria-label="Что важно">
+              <li>формат «ковёр»</li>
+              <li>любой орнамент</li>
+              <li>~20×25 см</li>
+            </ul>
+            <p class="avail avail--yes"><i aria-hidden="true"></i>Doubleprint — в наличии, успеет</p>
+            <div class="links">
+              <a class="btn btn--primary" href="https://www.wildberries.by/catalog/693411359/detail.aspx" target="_blank" rel="noopener noreferrer">Wildberries 1 <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--primary" href="https://www.wildberries.by/catalog/173191364/detail.aspx" target="_blank" rel="noopener noreferrer">Wildberries 2 <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--ghost" href="https://doubleprint.by/product/3d-kovrik-dlja-myshki-kover" target="_blank" rel="noopener noreferrer">Doubleprint <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="note" aria-label="Пожелание">
+      <div class="note__card">
+        <div class="note__text">
+          <p class="note__kicker">И последнее</p>
+          <h2>Я очень сильно доверяю твоему выбору</h2>
+          <p>
+            И знаю, что ты не ошибёшься. Выбери, пожалуйста, что-то одно из списка — то, что тебе
+            самой больше по душе. Я буду рад любому варианту, потому что его выберешь ты.
+            И помни: для меня главное — не подарок, а любимая девушка.
+          </p>
+        </div>
+        <p class="note__sign">С любовью ❤️</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Вишлист обновлён 8 декабря 2026 · Сделано с любовью</p>
+    <p class="footer__small">Ссылки ведут в белорусские магазины и на маркетплейсы. Цены и наличие могут меняться.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
